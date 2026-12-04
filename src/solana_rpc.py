@@ -12,6 +12,7 @@ import os
 import time
 import urllib.error
 import urllib.request
+
 RPC_URL = os.environ.get("SOLANA_RPC_URL", "https://api.mainnet-beta.solana.com")
 
 
